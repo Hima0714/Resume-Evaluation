@@ -4,10 +4,10 @@ langchain==0.3.14
 langchain-core==0.3.29
 langchain-community==0.3.14
 langchain-groq==0.2.3
-langchain-chroma==0.2.2
-#langchain-huggingface==0.1.2
-fastembed==0.3.6
-chromadb==0.6.3
+langchain-chroma
+langchain-huggingface
+# fastembed==0.3.6
+chromadb
 #sentence-transformers==3.3.1
 pypdf==5.1.0
 python-docx==1.1.2

@@ -9,8 +9,9 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 from langchain_groq import ChatGroq
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-#from langchain_huggingface import HuggingFaceEmbeddings
-from langchain_community.embeddings import FastEmbedEmbeddings
+from langchain_huggingface import HuggingFaceEmbeddings
+#from langchain_community.embeddings import FastEmbedEmbeddings
+# from langchain_openai import OpenAIEmbeddings
 from langchain_chroma import Chroma
 from dotenv import load_dotenv
 load_dotenv()
@@ -29,9 +30,8 @@ def get_llm(model: str = "openai/gpt-oss-120b", temperature: float = 0.2):
     return ChatGroq(model=model, temperature=temperature)
 
 def get_embeddings():
-    return FastEmbedEmbeddings()
-# def get_embeddings():
-#     return HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
+    # return FastEmbedEmbeddings()
+    return HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
 
 # -----------------------------
 # Stage 1: Load Documents
