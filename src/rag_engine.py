@@ -59,7 +59,7 @@ def split_documents(docs: List[Document], chunk_size: int = 800, chunk_overlap: 
 # -----------------------------
 # Stage 3 + 4: Embeddings + Vector DB
 # -----------------------------
-def build_vectorstore(chunks: List[Document], persist_directory: str = DB_DIR):
+def build_vectorstore(chunks: List[Document]):
     # if Path(persist_directory).exists():
     #     shutil.rmtree(persist_directory)
 
