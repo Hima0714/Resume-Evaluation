@@ -66,7 +66,7 @@ def build_vectorstore(chunks: List[Document], persist_directory: str = DB_DIR):
     vectorstore = Chroma.from_documents(
         documents=chunks,
         embedding=get_embeddings(),
-        persist_directory=persist_directory,
+        #persist_directory=persist_directory,
         collection_name="career_coach_rag",
     )
     return vectorstore
